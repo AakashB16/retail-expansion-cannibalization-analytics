@@ -1,0 +1,11 @@
+Store_ID,Store_Name,Area,City,Latitude,Longitude,Opening_Date,Store_Size_sqft,Monthly_Rent,Store_Type
+S01,UrbanMart Indiranagar,Indiranagar,Bengaluru,12.9784,77.6408,2022-06-15,10500,520000,Supermarket
+S02,UrbanMart Koramangala,Koramangala,Bengaluru,12.9352,77.6245,2023-02-10,9800,485000,Supermarket
+S03,UrbanMart HSR Layout,HSR Layout,Bengaluru,12.9116,77.6389,2023-08-01,8700,410000,Supermarket
+S04,UrbanMart Whitefield,Whitefield,Bengaluru,12.9698,77.7499,2023-04-20,11200,460000,Hyperlocal
+S05,UrbanMart Jayanagar,Jayanagar,Bengaluru,12.9299,77.583,2022-11-05,9200,430000,Supermarket
+S06,UrbanMart Malleshwaram,Malleshwaram,Bengaluru,13.0035,77.5707,2023-10-12,8200,390000,Neighbourhood
+S07,UrbanMart Domlur,Domlur,Bengaluru,12.9616,77.6387,2025-03-01,6200,330000,Neighbourhood
+S08,UrbanMart HSR Sector 7,HSR Layout,Bengaluru,12.9182,77.6296,2025-06-01,6500,345000,Neighbourhood
+S09,UrbanMart Hoodi,Hoodi,Bengaluru,12.9918,77.7151,2025-08-01,6900,360000,Neighbourhood
+S10,UrbanMart JP Nagar,JP Nagar,Bengaluru,12.9064,77.5857,2025-10-01,6100,315000,Neighbourhood
